@@ -1,0 +1,7 @@
+# Shad client library (exact version: every API call was verified against 1.20.0)
+darkob==1.20.0
+# Terminal-only Persian display (pure Python)
+arabic-reshaper>=3.0.0
+python-bidi==0.4.2
+# Time zone database (Windows and Termux ship none)
+tzdata>=2024.1

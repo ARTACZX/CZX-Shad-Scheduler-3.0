@@ -1,0 +1,3 @@
+{"ts": "2026-12-11T10:50:21.156+00:00", "level": "WARNING", "logger": "darkob.client.core.api", "msg": "Data Centers unreachable (attempt 1/5): Cannot connect to host shgetdcmess.iranlms.ir:443 ssl:default [The network connection was aborted by the local system]"}
+{"ts": "2026-12-11T10:53:20.589+00:00", "level": "ERROR", "logger": "czx", "msg": "operation failed", "account": "147c010979f84027b1b85069d0ad6f6f", "operation": "logout", "kind": "auth_expired", "detail": "ابتدا وارد حساب شوید."}
+{"ts": "2026-12-11T10:53:31.333+00:00", "level": "ERROR", "logger": "czx", "msg": "operation failed", "account": "8d6624e57b134d339c4fab59ce2540c4", "operation": "logout", "kind": "auth_expired", "detail": "ابتدا وارد حساب شوید."}
